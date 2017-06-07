@@ -3,7 +3,7 @@
 * [[2017.1|PG 2017.1]]
 
 ## Methods
-* Variants
+* Validating variants
 * Confident regions
 * Hybrid truthset
 

@@ -1,2 +1,2 @@
 For more information or to cite Platinum Genomes, see:
-* Eberle, MA _et al._ (2017) A reference data set of 5.4 million phased human variants validated by genetic inheritance from sequencing a three-generation 17-member pedigree. _Genome Research_ 27:157-164. doi:[10.1101/gr.210500.116](http://dx.doi.org/10.1101/gr.210500.116)
+* Eberle, MA _et al._ (2017) A reference data set of 5.4 million phased human variants validated by genetic inheritance from sequencing a three-generation 17-member pedigree. _Genome Research_, 27:157-164. doi:[10.1101/gr.210500.116](http://dx.doi.org/10.1101/gr.210500.116)

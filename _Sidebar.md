@@ -1,3 +1,3 @@
-Releases
+## Releases
 * 2016.1
 * 2017.1

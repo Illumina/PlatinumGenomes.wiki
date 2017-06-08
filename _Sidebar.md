@@ -3,9 +3,9 @@
 * [[2017.1|PG 2017.1]]
 
 ### Methods
-* Validating variants
-* Confident regions
-* Hybrid truthset
+* [[Validating variants]]
+* [[Confident regions]]
+* [[Hybrid truthset]]
 
 ### Usage 
-* Benchmarking
+* [[Benchmarking]]

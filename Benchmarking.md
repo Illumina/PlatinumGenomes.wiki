@@ -5,8 +5,9 @@ new sequencing run of the NA12878 or NA12877 cell lines) against the PG gold sta
 
 A simple hap.py call might be:
 
-```sh
-hap.py -r /path/to/reference.fasta -o output -f confident_regions.bed.gz truth.vcf.gz query.vcf.gz
+```bash
+hap.py -r /path/to/reference.fasta -o output -f confident_regions.bed.gz \
+  truth.vcf.gz query.vcf.gz
 ```
 
 Files will be created with the prefix `output` that will contain lots of summary statistics, the most important being precision (the proportion of your query which is correct; `TP/(TP+FP)`) and recall (also know as sensitivity, the proportion of the 

@@ -6,10 +6,11 @@ As a simplified overview, the steps in building the PG truthset are:
 2. Use highest confidence SNVs to infer inheritance of the four parental haplotypes through the lower pedigree. Pedigree 
   haplotyping was done using the [MERLIN software](https://doi.org/10.1038/ng786), with manual curation to reduce the number of crossovers.
 3. Process sequencing data with a variety of different pipelines, each tuned for sensitivity. These pipelines
-  included BWA + GATK HaplotypeCaller, Illumina ISAS (isaac aligner + Strelka variant caller), FreeBayes and Platypus.
+  included BWA + GATK HaplotypeCaller, Illumina ISAS (isaac aligner + Strelka variant caller), BWA + FreeBayes and 
+ BWA + Platypus.
 4. Use known haplotype inheritance to filter candidates which violate Mendelian inheritance.
-5. Apply k-mer filtering to screen artefacts and errors. This step builds k-mers representing local expected haplotypes
-  and looks for exact matches in the aligned reads of individuals who have inherited each variant.
+5. Apply k-mer filtering to screen artefacts and errors. This step builds 51-mers representing local expected 
+  haplotype sequence and looks for exact matches in the aligned reads of individuals who have inherited each variant.
 6. Use homozygous reference calls over all individuals to generate a confident regions track.
 
 

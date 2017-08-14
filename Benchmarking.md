@@ -10,7 +10,8 @@ hap.py -r /path/to/reference.fasta -o output truth.vcf.gz query.vcf.gz
 ```
 
 Files will be created with the prefix `output` that will contain lots of summary statistics, the most important being precision (the proportion of your query which is correct; `TP/(TP+FP)`) and recall (also know as sensitivity, the proportion of the 
-truthset that is matched by records in the query; `TP/(TP+FN)`).
+truthset that is matched by records in the query; `TP/(TP+FN)`). In this example, `output.summary.csv` would contain a 
+high-level overview of precision and recall at ALL (unfiltered query VCF) and PASS (all filters applied).
 
 ## Resources
 * [hap.py documentation](https://github.com/Illumina/hap.py/blob/master/doc/happy.md)

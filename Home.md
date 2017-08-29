@@ -13,5 +13,5 @@
 
 ## Contact
 
-Please [[open an issue|https://git.illumina.com/bmoore1/platinum-genomes/issues]] for any feedback and questions.
+Please [[open an issue|https://github.com/Illumina/PlatinumGenomes/issues]] for any feedback and questions.
 

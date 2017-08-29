@@ -1,5 +1,3 @@
-This wiki contains some documentation for the Platinum Genomes small variant truthsets.
-
 ## Contents
 ### Releases
 * [[2016.1|PG 2016.1]]
@@ -16,3 +14,4 @@ This wiki contains some documentation for the Platinum Genomes small variant tru
 ## Contact
 
 Please [[open an issue|https://git.illumina.com/bmoore1/platinum-genomes/issues]] for any feedback and questions.
+

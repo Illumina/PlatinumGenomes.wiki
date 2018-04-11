@@ -1,4 +1,4 @@
-Full method details of how variants are validated are given in the [PG manuscript](dx.doi.org/10.1101/gr.210500.116).
+Full method details of how variants are validated are given in the [PG manuscript](https://dx.doi.org/10.1101/gr.210500.116).
 
 As a simplified overview, the steps in building the PG truthset are:
 
